@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Progress Steps</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="progress-container" role="list" aria-label="Progress steps">
+        <div
+          class="progress"
+          id="progress"
+          role="progressbar"
+          aria-label="Progress"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        ></div>
+        <div class="circle active" role="listitem" aria-current="step">1</div>
+        <div class="circle" role="listitem">2</div>
+        <div class="circle" role="listitem">3</div>
+        <div class="circle" role="listitem">4</div>
+      </div>
+
+      <div id="status" class="sr-only" aria-live="polite"></div>
+
+      <button class="btn" id="prev" type="button" aria-label="Previous step" disabled>
+        Prev
+      </button>
+      <button class="btn" id="next" type="button" aria-label="Next step">Next</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
