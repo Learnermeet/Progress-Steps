@@ -27,3 +27,5 @@ Example (VS Code Live Server):
 - `style.css` — styling
 - `script.js` — behavior
 
+---
+Made with ♥ by Meet Parmar
